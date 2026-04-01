@@ -4,7 +4,7 @@ Claimly is a subscription-based microinsurance platform built for South African 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Features](#features)
@@ -70,7 +70,7 @@ The backend uses an **in-memory MongoDB** instance for local development — no 
 
 ```
 Claimly/
-├── start.js                  # 🚀 Main launcher — run this to start everything
+├── start.js                  # Main launcher — run this to start everything
 ├── .gitignore
 ├── package.json
 │
@@ -150,9 +150,9 @@ node start.js
 ```
 
 This single command will:
-1. ✅ Start the **backend API** on `http://localhost:3001`
-2. ✅ Start the **frontend** on `http://localhost:8124`
-3. ✅ Automatically open **two browser tabs**:
+1. Start the **backend API** on `http://localhost:3001`
+2. Start the **frontend** on `http://localhost:8124`
+3. Automatically open **two browser tabs**:
    - **Tab 1:** User-facing app → `http://localhost:8124/`
    - **Tab 2:** Admin dashboard → `http://localhost:8124/#admin`
 
@@ -265,4 +265,4 @@ All variables live in `backend/.env`. See `backend/.env.example` for the full te
 
 ---
 
-*Built with ❤️ for Claimly · Demo Version*
+*Built by Omphile Hlongwane with ❤️ for Claimly · Demo Version*
